@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Credit Score</string>
+
+    <string name="credit_score_error_title">Failed to load credit score</string>
+    <string name="your_credit_score">Your credit score is</string>
+    <string name="credit_score_out_of">out of %d</string>
+</resources>
